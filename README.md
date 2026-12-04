@@ -6,7 +6,7 @@ This repository documents my hands-on labs, projects, notes, and continuous lear
 
 ---
 
-## AWS Achievement
+## Badges & Credentials
 
 [![AWS Cloud Quest: Cloud Practitioner - Training Badge](https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob)](https://www.credly.com/badges/167e32de-94db-4942-9986-2d74fd6bde11/public_url)
 
