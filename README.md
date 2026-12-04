@@ -6,6 +6,12 @@ This repository documents my hands-on labs, projects, notes, and continuous lear
 
 ---
 
+## AWS Achievement
+
+[![View AWS badge on Credly](https://img.shields.io/badge/AWS-View%20verified%20badge-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/167e32de-94db-4942-9986-2d74fd6bde11/public_url)
+
+---
+
 ## About Me
 
 Hi, I'm Kedibone Shuping.
